@@ -24,7 +24,7 @@ help:
 	@echo "make lint -- runs pre-commit checks"
 	@echo "make deploy -- run deployment script"
 	@echo ""
-	@echo "make mc-relock -- update mediacloud private package .latest git hashes"
+	@echo "make relock -- update uv.lock"
 	@echo "make clean -- remove development environment"
 	@echo "make list-outdated -- list outdated dependencies"
 	@echo "make update-pre-commit -- update .pre-commit-config.yaml"
@@ -53,8 +53,8 @@ uv.lock: pyproject.toml
 	uv lock
 
 ## update mediacloud private package .latest git hashes; run by pre-commit
-mc-relock: uv.lock
-	uv lock `awk '/git.https:\/\/github.com\/mediacloud\// { print }' pyproject.toml | sed -e 's/^ *"/--upgrade-package /' -e 's/ *@.*//'`
+relock:
+	uv lock --upgrade `awk '/git.https:\/\/github.com\/mediacloud\// { print }' pyproject.toml | sed -e 's/^ *"/--upgrade-package /' -e 's/ *@.*//'`
 
 ## update .pre-commit-config.yaml
 update-pre-commit:	$(VENVDONE)
