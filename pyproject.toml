@@ -59,7 +59,7 @@ dev = [
 # but kept separate in case this changes.
 # (COULD use "mypy --install-types" for stubs?)
 mypy = [
-    "mypy",
+    "mypy ~= 2.4.0",	       # config property complaints with 2.5.0
     "types-PyYAML ~= 6.0.0",
 ]
 
