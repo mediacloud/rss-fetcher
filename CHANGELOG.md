@@ -4,9 +4,9 @@ Change Log
 
 NOTE: update app version in pyproject.toml!
 
-## v1.1.0 2026-10-??
+## v1.1.0 2026-12-27
 
-* Update to Python 3.12
+* Update to Python 3.13
 * Update dependencies
 * Switch from pip etc to uv
   + uv.lock replaces generated requirements files

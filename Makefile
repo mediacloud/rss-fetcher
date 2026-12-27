@@ -24,7 +24,7 @@ help:
 	@echo "make lint -- runs pre-commit checks"
 	@echo "make deploy -- run deployment script"
 	@echo ""
-	@echo "make relock -- update uv.lock"
+	@echo "make relock -- update uv.lock for MC .latest versions"
 	@echo "make clean -- remove development environment"
 	@echo "make list-outdated -- list outdated dependencies"
 	@echo "make update-pre-commit -- update .pre-commit-config.yaml"

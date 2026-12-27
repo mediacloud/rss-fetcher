@@ -57,6 +57,7 @@ dev = [
 # dependencies for mypy/typing
 # using uv, these are installed in the development .venv
 # but kept separate in case this changes.
+# (COULD use "mypy --install-types" for stubs?)
 mypy = [
     "mypy",
     "types-PyYAML ~= 6.0.0",
